@@ -1,4 +1,4 @@
-Ques1>>
+# Ques1>>
 #include<stdio.h>
 #include<string.h>
 void input(char a[10][100]);
